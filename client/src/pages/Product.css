@@ -1,0 +1,22 @@
+.product-card {
+  width: 350px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  background: #fff;
+  padding: 15px;
+  margin: 20px;
+  text-align: center;
+}
+
+.product-img {
+  width: 100%;
+  height: 200px;   /* FIX HEIGHT */
+  object-fit: cover; /* AUTO CROP IMAGE */
+  border-radius: 10px;
+}
+
+.price {
+  color: green;
+  font-weight: bold;
+}

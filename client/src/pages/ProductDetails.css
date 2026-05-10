@@ -1,0 +1,64 @@
+.details-page {
+  background: #0f172a;
+  min-height: 100vh;
+  padding: 40px;
+  color: white;
+}
+
+.details-card {
+  display: flex;
+  gap: 30px;
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.details-card img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.info h2 {
+  margin-bottom: 10px;
+}
+
+.info h3 {
+  color: #22c55e;
+}
+
+/* FIX IMAGE SIZE */
+.details-card img {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* INFO SECTION */
+.info {
+  flex: 1;
+}
+
+/* CONTACT BUTTON */
+.contact-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: #25D366;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-btn:hover {
+  background: #1ebe5d;
+}
+.back-btn {
+  margin-bottom: 20px;
+  padding: 8px 15px;
+  background: #334155;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

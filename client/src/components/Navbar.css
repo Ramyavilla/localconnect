@@ -1,0 +1,30 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #020617;
+  border-bottom: 1px solid #2167d8;
+}
+
+.logo {
+  color: #38bdf8;
+}
+
+.links a {
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.logout-btn {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}

@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* links */
+a {
+  text-decoration: none;
+  color: #94a3b8;
+}
+
+a:hover {
+  color: #38bdf8;
+}
